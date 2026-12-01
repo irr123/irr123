@@ -1,0 +1,167 @@
+<!doctype html><html lang=en-US><head><meta charset=UTF-8><meta name=viewport content="width=device-width,initial-scale=1"><title>My agentic software development life cycle | How I use contex...</title><meta name=description content="How I use context, checks, and human review to work with agents across the software development life cycle."><link rel=canonical href=https://bogomolov.work/blog/posts/my-agentic-software-development-life-cycle/><link rel=alternate type=application/rss+xml href=/index.xml title="The Archive"><link rel=icon href=/favicon.ico sizes=32x32><link rel=icon href=/icon.svg type=image/svg+xml><link rel=apple-touch-icon href=/apple-touch-icon.png><link rel=manifest href=/site.webmanifest><meta property="og:title" content="My agentic software development life cycle"><meta property="og:description" content="How I use context, checks, and human review to work with agents across the software development life cycle."><meta property="og:type" content="article"><meta property="og:url" content="https://bogomolov.work/blog/posts/my-agentic-software-development-life-cycle/"><meta property="og:image" content="https://bogomolov.work/blog/posts/my-agentic-software-development-life-cycle/hero.jpg"><meta name=twitter:card content="summary_large_image"><meta name=twitter:creator content="@_irr123"><meta property="twitter:domain" content="bogomolov.work"><meta property="twitter:url" content="https://bogomolov.work/blog/posts/my-agentic-software-development-life-cycle/"><meta name=twitter:title content="My agentic software development life cycle"><meta name=twitter:description content="How I use context, checks, and human review to work with agents across the software development life cycle."><meta name=twitter:image content="https://bogomolov.work/blog/posts/my-agentic-software-development-life-cycle/hero.jpg"><meta name=theme-color content="#2a2b2c"><style>:root{color-scheme:light dark;--content-w:720px;--line-height:1.625;--size-0:0.125rem;--size-1:1.125rem;--size-2:1.5rem;--size-3:2rem;--bg:#2a2b2c;--fg:#fefff0;--link:#79a8ff;--visited:#f78fe7}*,*::before,*::after{margin:0;padding:0}html,body{height:100%}html{scrollbar-gutter:stable}body{min-height:100%;font:var(--size-1)monospace;line-height:var(--line-height);overflow-wrap:break-word;background:var(--bg);color:var(--fg);--border:var(--fg);--pf-text:var(--fg);--pf-text-secondary:var(--fg);--pf-text-muted:var(--fg);--pf-background:var(--bg);--pf-border:var(--border);--pf-border-focus:var(--fg);--pf-hover:var(--bg);--pf-mark:var(--fg);--pf-border-radius:0;--pf-font:monospace;--pf-input-font-size:var(--size-1);--pf-summary-font-size:var(--size-1);--pf-result-title-font-size:var(--size-1);--pf-result-excerpt-font-size:var(--size-1);--pf-skeleton:var(--bg);--pf-skeleton-shine:var(--bg);--pf-shadow-sm:none;--pf-shadow-md:none;--pf-shadow-lg:none}body[a=light]{--bg:#f8f8ff;--fg:#2a2b2c;--link:#3548cf;--visited:#8f0075}@media(prefers-color-scheme:light){body[a=auto]{--bg:#f8f8ff;--fg:#2a2b2c;--link:#3548cf;--visited:#8f0075}}h1{font-size:var(--size-3);font-size:clamp(var(--size-3),calc(1.4rem + 2vw),calc(var(--size-3) * 2));line-height:1.15;position:relative;width:80vw;max-width:1280px;left:50%;transform:translateX(-50%);text-align:center}h2{font-size:var(--size-2);font-size:clamp(var(--size-2),calc(1.2rem + 1vw),calc(var(--size-2) * 1.5));line-height:1.15}h1,h2,h3,h4,h5,h6{margin:var(--size-1)0 0}p,li,hr,pre,video,figure,details,blockquote,.post-next,.table-scroll{margin:var(--size-0)0 0}details[open]{border-left:1px solid var(--border);border-bottom:1px solid var(--border)}a,details summary{text-decoration:underline dotted;text-decoration-thickness:.5px;text-underline-offset:.2rem}a:hover,details summary:hover{text-decoration-style:solid;text-decoration-thickness:2px}details summary{cursor:pointer}a{color:var(--link)}a:visited{color:var(--visited)}ul{padding-inline-start:2ch}ol{padding-inline-start:3.5ch}figcaption{text-align:center}img,.w{margin:0 auto}img{max-width:100%;height:auto;display:block}pre{padding:var(--size-0);overflow-x:auto}code{background:var(--fg);color:var(--bg)}pre code{background:0 0;color:inherit}blockquote{border-left:1px solid var(--border);padding-left:var(--size-1)}.table-scroll{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}table{width:100%;border-collapse:collapse}th,td{border:1px solid var(--border);padding:var(--size-0)}input,textarea,select,button{color:var(--fg);background:var(--bg);border:0;border-bottom:1px solid var(--border);border-radius:0;font:inherit}textarea{resize:vertical}input::placeholder,textarea::placeholder{color:var(--fg)}.post-meta{display:flex;justify-content:space-between;align-items:flex-start;gap:var(--size-0)}.post-meta time{flex-shrink:0;white-space:nowrap}.post-unit+.post-unit::before{content:"\25C6  \25C6  \25C6"/"";display:block;text-align:center;margin:var(--size-3)0}.w,.site-footer{max-width:var(--content-w)}.site-footer{display:flex;flex-wrap:wrap;gap:var(--size-0);margin:var(--size-0)auto 0}.site-footer .links{margin-left:auto}@media(max-width:640px){h1{width:100%}.w,.site-footer{padding:0 var(--size-0)}}pagefind-input .pf-input{margin-bottom:var(--size-1)!important;border-width:0 0 1px!important;box-shadow:none!important}.pf-summary,.pf-result-title,.pf-result-excerpt{line-height:var(--line-height)!important}.pf-heading-chip{border-radius:0!important}</style><link rel=preconnect href=https://cdn.jsdelivr.net><link rel=preconnect href=https://faro-collector-prod-eu-west-2.grafana.net crossorigin><script type=application/ld+json>{"@context":"https://schema.org","@type":"Article","author":{"@type":"Person","name":"Ivan Bogomolov","url":"https://bogomolov.work"},"dateModified":"2026-11-29T10:55:56Z","datePublished":"2026-11-29T10:55:56Z","description":"How I use context, checks, and human review to work with agents across the software development life cycle.","headline":"My agentic software development life cycle","image":"https://bogomolov.work/blog/posts/my-agentic-software-development-life-cycle/hero.jpg","mainEntityOfPage":{"@id":"https://bogomolov.work/blog/posts/my-agentic-software-development-life-cycle/","@type":"WebPage"}}</script></head><body a=auto><main class=w aria-label=Content><span hidden data-pagefind-meta=image[content] content="/blog/posts/my-agentic-software-development-life-cycle/hero_hu_596bcfacf9561ae4.webp"></span><div id=post-feed><article class=post-unit data-url=/blog/posts/my-agentic-software-development-life-cycle/ data-next=/blog/posts/null-hypothesis-ai-code-differs/><header class=post-meta><details class=breadcrumbs><summary>Breadcrumbs</summary><nav aria-label=Breadcrumb><ol><li><a href=/>Home</a></li><li><a href=/blog/>The Archive</a></li><li><a href=/blog/posts/>Posts</a></li><li><span aria-current=page>My agentic software development life cycle</span></li></ol></nav></details><script type=application/ld+json>{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://bogomolov.work/","name":"Home","position":1},{"@type":"ListItem","item":"https://bogomolov.work/blog/","name":"The Archive","position":2},{"@type":"ListItem","item":"https://bogomolov.work/blog/posts/","name":"Posts","position":3},{"@type":"ListItem","item":"https://bogomolov.work/blog/posts/my-agentic-software-development-life-cycle/","name":"My agentic software development life cycle","position":4}]}</script><time datetime=2026-11-29T10:55:56+00:00>2026-11-29</time></header><h1>My agentic software development life cycle</h1><p>Recent claims about Claude sabotaging tasks convinced me again that <em>Software
+factories</em>, in general, are out of reach with the current approach.</p><figure><a href=/blog/posts/my-agentic-software-development-life-cycle/hero.jpg target=_blank rel="noopener noreferrer"><picture><source srcset="/blog/posts/my-agentic-software-development-life-cycle/hero_hu_4e6f8ff0553a737c.webp 360w, /blog/posts/my-agentic-software-development-life-cycle/hero_hu_72ebbd786fb82472.webp 540w, /blog/posts/my-agentic-software-development-life-cycle/hero_hu_a5a4361ceddd651b.webp 720w, /blog/posts/my-agentic-software-development-life-cycle/hero_hu_efb7a64503e17a70.webp 1080w, /blog/posts/my-agentic-software-development-life-cycle/hero_hu_ec0f762947c71bc4.webp 1376w" sizes="(max-width: 720px) calc(100vw - 1.5rem), 720px" type=image/webp><source srcset="/blog/posts/my-agentic-software-development-life-cycle/hero_hu_c53cfbee1c4cc9e8.jpg 360w, /blog/posts/my-agentic-software-development-life-cycle/hero_hu_4e5bec4ecc1129bf.jpg 540w, /blog/posts/my-agentic-software-development-life-cycle/hero_hu_792e3ebaf8a8e93.jpg 720w, /blog/posts/my-agentic-software-development-life-cycle/hero_hu_7f0c118431d227d0.jpg 1080w, /blog/posts/my-agentic-software-development-life-cycle/hero_hu_d42ef7a064c3e062.jpg 1376w" sizes="(max-width: 720px) calc(100vw - 1.5rem), 720px" type=image/jpeg><img src=/blog/posts/my-agentic-software-development-life-cycle/hero_hu_d42ef7a064c3e062.jpg width=1376 height=768 alt="tests ok, prod down" loading=eager fetchpriority=high decoding=sync></picture></a></figure><p><em>Factories</em> have to detect sabotage first, based on metrics and statistics. But
+the problem was raised by a new model that didn’t cheat. Until there’s a way to
+measure cheating, a <em>Software factory</em> is a nice pump moving your money to token
+providers. And I don’t see any suitable criteria for how those <em>Factories</em> could
+measure how much a model cheats.</p><p>The hype around ASDLC has cooled lately, but I’ve seen a book on the subject, so
+let me get some traffic by sharing my experience.</p><h2 id=classic-sdlc><a href=/blog/posts/my-agentic-software-development-life-cycle/#classic-sdlc aria-label="Permalink to Classic SDLC">¶</a>&nbsp;Classic SDLC</h2><p>The familiar Agile and Waterfall approaches use different strategies for a
+similar pipeline: the software development life cycle.</p><ol><li>Analysis</li><li>Design</li><li>Development</li><li>Testing</li><li>Deployment</li><li>Maintenance</li></ol><p>Pros of such an approach: it works, time-proven; cons are that developers are
+too slow, and so are QA and DevOps. They have to argue less and type faster, and
+features will reach production faster.</p><p>In the olden, pre-agent era, managers cared about process measurement. They
+tracked <em>cycle time</em> for development (3) + testing (4) + deployment (5), and
+<em>lead time</em> across the whole feature journey, from idea to user feedback.
+Usually, those metrics showed that <em>cycle time</em> was the smallest fraction of the
+whole <em>lead time</em>.</p><p>Before coding could start, someone had to collect and analyze requirements
+(business + non-functional), formulate a product hypothesis, and design an A/B
+experiment to validate the hypothesis with numbers. After deployment, the test
+still needed enough traffic to reach statistically meaningful results. Remember
+the previous generation’s hype? They called this a <em>data-driven company</em>.</p><h3 id=a-means-agentic><a href=/blog/posts/my-agentic-software-development-life-cycle/#a-means-agentic aria-label="Permalink to “A” means agentic">¶</a>&nbsp;“A” means agentic</h3><p>The ASDLC pitch addresses those cons: everyone CEO now. Drop a raw idea into
+chat, and the agent will handle the rest and notify you when the release is
+complete. Time for the next idea.</p><p>I know some specialized agents that can solve a limited class of tasks under the
+right conditions, though the result costs more than having a person do the work
+manually. But as I said already, a general autonomous and uncontrolled factory
+will benefit the shovel seller, not you.</p><p>Anyway, agents are challenging the working pipeline, and there is room for
+improvement.</p><h2 id=deterministic-has-to-be-the-word-of-the-year><a href=/blog/posts/my-agentic-software-development-life-cycle/#deterministic-has-to-be-the-word-of-the-year aria-label="Permalink to Deterministic has to be the word of the year">¶</a>&nbsp;Deterministic has to be the word of the year</h2><p>Current models are great at solving small chunks of work, but still unreliable
+at coordinating within a larger process. As in non-agent processes, add more
+participants/workers/<a href=/blog/posts/ai-agent-architecture-model-harness-intent/>agents</a> and you also add a
+coordination tax.</p><p><a href=https://arxiv.org/abs/2611.05417 target=_blank rel="noopener noreferrer">Organizing Intelligence</a> separates task
+competence from coordination. I use two angles to manage the latter:</p><ul><li><em>Context management</em>: what the agent knows and passes on.</li><li><em>Rails</em>: what it can do and how its work is checked.</li></ul><h3 id=the-context-management-which-is-king><a href=/blog/posts/my-agentic-software-development-life-cycle/#the-context-management-which-is-king aria-label="Permalink to The context management (which is king)">¶</a>&nbsp;The context <em>management</em> (which is king)</h3><p>A feature moves from analysis to design and development through Confluence and
+meetings, then gets clarified in less formal chats and other communications.
+Some Confluence docs may never be read, while the most important context lives
+in a single private conversation in Slack.</p><p>With an agent, anyone can <a href=/blog/posts/querying-documents-with-llms-instead-of-reading-them/>process</a> more
+data, and generate and test hypotheses against it. But it works only if the data
+is accessible.</p><h4 id=a-shared-knowledge-base><a href=/blog/posts/my-agentic-software-development-life-cycle/#a-shared-knowledge-base aria-label="Permalink to A shared knowledge base">¶</a>&nbsp;A shared knowledge base</h4><p>Processes need to evolve to keep and update requirements, research, decisions,
+diagrams, and meeting transcripts where anyone involved can use them.</p><p>I would keep three kinds of context separate:</p><ul><li>Project level: knowledge that survives individual tasks, such as domain terms
+and architectural decisions.</li><li>Task level: requirements and acceptance criteria.</li><li>Session level: a handoff. Record what you did, what is still open, and what
+comes next.</li></ul><p>At the end of a session, update and clean up task context. When the task is
+complete, update project-level context, move the task out of active context, and
+put it into cold storage.</p><p>Outdated hypotheses and other mid-term artifacts have to go to prevent the
+knowledge base from becoming a pile of <a href=/blog/posts/rotten-specs/>rotten specs</a>.</p><h4 id=research-and-grilling><a href=/blog/posts/my-agentic-software-development-life-cycle/#research-and-grilling aria-label="Permalink to Research and grilling">¶</a>&nbsp;Research and grilling</h4><p>During analysis, the agent uses the knowledge base to compare hypotheses and
+spot gaps in the requirements.</p><p>During design, grilling helps: the agent challenges the solution. Don’t forget
+to merge findings and results into the upstream knowledge base.</p><h4 id=workspace-instructions-and-skills><a href=/blog/posts/my-agentic-software-development-life-cycle/#workspace-instructions-and-skills aria-label="Permalink to Workspace, instructions, and skills">¶</a>&nbsp;Workspace, instructions, and skills</h4><p>For development, it’s convenient to restructure a plain workspace into a
+“metarepository” structure, with a single root for the whole project. For
+example:</p><pre tabindex=0><code>~/workspace/
+  product-i-m-working-on/
+    backend-repo-1/
+    backend-repo-2/
+    frontend-repo/
+    deploy-scripts/
+    ...
+    some related and unstructured docs
+  thirdparty-repo-1/
+</code></pre><p>It allows you to start the agent from the root and give it access to all related
+stuff.</p><p>Use a cascade of <code>AGENTS.md</code> files: shared at the root, local ones close to the
+work they cover. Keep them short enough to maintain. For example, I have
+<code>~/workspace/&lt;repo>/&lt;service>/internal/db/AGENTS.md</code> specifically for data
+modeling.</p><h3 id=automated-feedback><a href=/blog/posts/my-agentic-software-development-life-cycle/#automated-feedback aria-label="Permalink to Automated feedback">¶</a>&nbsp;Automated feedback</h3><p>Context <em>management</em> doesn’t prevent drifting. Rails try to handle it by
+determining where and how the agent can act, and which results are acceptable.
+Rails may return immediate feedback so the agent can continue the loop, or force
+a hard stop.</p><h4 id=let-the-agent-see-its-work><a href=/blog/posts/my-agentic-software-development-life-cycle/#let-the-agent-see-its-work aria-label="Permalink to Let the agent see its work">¶</a>&nbsp;Let the agent see its work</h4><p>With a runnable environment and a way to interact with it, make changes, and
+check results, the agent can change the code, run a test, read the error, fix
+the problem, and repeat before asking for review. That’s the autonomy we all
+want to achieve.</p><p>The first steps are <a href=/blog/posts/null-hypothesis-ai-code-differs/>formatting and linting</a>. No need to persuade the agent
+to put <code>{</code> on the same or next line; cover it with a gate. Next, build, unit,
+and integration tests. All of them have to pass before calling for human
+attention.</p><p>A local dev environment with a minimal set of dependencies is a great
+opportunity to give the agent more autonomy by letting it run everything
+required and test the result.</p><p>I prefer that to building a pipeline that deploys the whole service to a test
+environment for an agent to test. Local runs have fewer dependencies and less
+room for environment drift. That pipeline is the least reliable and least
+valuable part of the job.</p><h4 id=rules-are-not-permissions><a href=/blog/posts/my-agentic-software-development-life-cycle/#rules-are-not-permissions aria-label="Permalink to Rules are not permissions">¶</a>&nbsp;Rules are not permissions</h4><p>Never treat <code>AGENTS.md</code> or other instructions as deterministic rules. Context
+cannot enforce rules on an agent. Use ACLs, sandboxing or virtualization, and
+real permissions for databases and repositories.</p><p>Git hooks aren’t protection. Use a protected branch with a CI gate.</p><h4 id=agentic-e2e-testing><a href=/blog/posts/my-agentic-software-development-life-cycle/#agentic-e2e-testing aria-label="Permalink to Agentic E2E testing">¶</a>&nbsp;Agentic E2E testing</h4><p>I wrote that agentic testing is unreliable but still useful. An agent can run
+E2E scenarios in a browser, collect screenshots and errors, and produce <em>a</em>
+report. I have used this for production smoke tests, including a crawl of pages
+and a call flow between two browser tabs.</p><p>The unreliability comes from non-deterministic agent behavior. That’s why
+someone must own the process: review the reports and investigate the results,
+even green ones.</p><h4 id=gates-review-and-deployment><a href=/blog/posts/my-agentic-software-development-life-cycle/#gates-review-and-deployment aria-label="Permalink to Gates: Review and deployment">¶</a>&nbsp;Gates: Review and deployment</h4><p>There is a separate cargo cult around code review: every PR needs an approval
+because every PR needs an approval. But what is the goal of this process? Find
+bugs? Maintain “code quality” (how do you measure it?)? Keep everyone on the
+same page? Choose some.</p><p>Anyway, the level of autonomy depends on the cost of a mistake.</p><p>In my workflow, I prefer review as a gate where I check structural boundaries
+and component responsibilities, and align my understanding with the code. Test
+data and fixtures are valuable data points too.</p><p>But for example, for a PoC or an experimental landing page, auto-approving
+review and deploying automatically may be a reasonable bet. On the other hand,
+for billing, security, or a network migration, I want a real review with an
+explicit deployment decision. See the Antigravity issue that locked Google
+Accounts. Such an incident has to have a name and a retro with a public
+postmortem, not just “agent did it”.</p><h4 id=maintenance><a href=/blog/posts/my-agentic-software-development-life-cycle/#maintenance aria-label="Permalink to Maintenance">¶</a>&nbsp;Maintenance</h4><p>Keep in mind the cost of a mistake. An agent will make one sooner or later. In
+my experience, read-only access to Kubernetes, Loki, Grafana, and other
+observability tools can help an agent investigate incidents and review metrics.
+But even with read-only access, privacy concerns remain.</p><p>I would not give the agent permission to change the infrastructure or write to
+the database. Reading an incident is one thing; executing a fix or a rollback is
+another.</p><h2 id=conclusion><a href=/blog/posts/my-agentic-software-development-life-cycle/#conclusion aria-label="Permalink to Conclusion">¶</a>&nbsp;Conclusion</h2><div class=table-scroll role=region aria-label="Context management and rails by SDLC step" tabindex=0><table><thead><tr><th scope=col>SDLC step</th><th scope=col>Context management</th><th scope=col>Rails and feedback</th></tr></thead><tbody><tr><td>Analysis</td><td>Research, existing decisions, task requirements</td><td>Acceptance criteria, open questions, decision to proceed</td></tr><tr><td>Design</td><td>Architecture, constraints, alternatives</td><td>Challenge assumptions; human review for significant decisions</td></tr><tr><td>Development</td><td>Code, project instructions, skills, related components</td><td>Permissions, sandbox, linting, tests</td></tr><tr><td>Testing</td><td>Scenarios, expected behavior, acceptance criteria</td><td>Unit and integration tests, CI, E2E reports and review</td></tr><tr><td>Deployment</td><td>Release plan, dependencies, logs, metrics</td><td>Access controls, approval based on risk, rollback plan</td></tr><tr><td>Maintenance</td><td>Incident history, changes, previous decisions</td><td>Monitoring, post-change checks, improvements after failures</td></tr></tbody></table></div><p>A computer can never be held accountable, therefore a computer must never make a
+management decision. (c) IBM 1979</p><nav class=post-next><a rel=next href=/blog/posts/null-hypothesis-ai-code-differs/>Continue: Null hypothesis: AI code differs →</a></nav></article></div><div id=feed-sentinel aria-hidden=true></div><script type=module>
+  const feed = document.getElementById("post-feed");
+  const sentinel = document.getElementById("feed-sentinel");
+  let loading = false;
+
+  const marker = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      const unit = e.target;
+      if (location.pathname === unit.dataset.url) continue;
+      history.replaceState({}, "", unit.dataset.url);
+      document.title = unit.dataset.title;
+    }
+  }, { rootMargin: "0px 0px -80% 0px" });
+  for (const unit of feed.children) {
+    unit.dataset.title = document.title;
+    marker.observe(unit);
+  }
+
+  function runScripts(root) {
+    for (const old of root.querySelectorAll("script")) {
+      const s = document.createElement("script");
+      for (const a of old.attributes) s.setAttribute(a.name, a.value);
+      s.textContent = old.textContent;
+      old.replaceWith(s);
+    }
+  }
+
+  async function loadNext() {
+    const tail = feed.lastElementChild;
+    const url = tail && tail.dataset.next;
+    if (loading || !url) { if (!url) loader.disconnect(); return; }
+    loading = true;
+    try {
+      const res = await fetch(url);
+      if (!res.ok) throw 0;
+      const doc = new DOMParser().parseFromString(await res.text(), "text/html");
+      const unit = doc.querySelector(".post-unit");
+      if (!unit) throw 0;
+      const imported = document.importNode(unit, true);
+      imported.dataset.title = doc.title;
+      feed.appendChild(imported);
+      marker.observe(imported);
+      const prev = tail.querySelector(".post-next");
+      if (prev) prev.remove();
+      runScripts(imported);
+    } catch { loader.disconnect(); }
+    loading = false;
+  }
+
+  const loader = new IntersectionObserver((entries) => {
+    if (entries.some((e) => e.isIntersecting)) loadNext();
+  }, { rootMargin: "800px" });
+  addEventListener("scroll", () => loader.observe(sentinel), { once: true, passive: true });
+</script></main><footer class=site-footer><span class=links><a href=/about/>About</a></span></footer><script type=module>
+  const webSdkScript = document.createElement("script");
+  webSdkScript.src = "https://cdn.jsdelivr.net/npm/@grafana/faro-web-sdk@2/dist/bundle/faro-web-sdk.iife.js";
+  webSdkScript.crossOrigin = "anonymous";
+  webSdkScript.onload = () => {
+    window.GrafanaFaroWebSdk.initializeFaro({
+      url: "https://faro-collector-prod-eu-west-2.grafana.net/collect/280a442f2880e6eb5e953a7169416ccf",
+      app: {
+        name: "blog",
+        version: "1.0.0",
+        environment: "production",
+      },
+      sessionTracking: {
+        samplingRate: 1,
+        persistent: true,
+      },
+    });
+  };
+
+  document.head.appendChild(webSdkScript);
+</script></body></html>

@@ -5,7 +5,7 @@ title: Security you can't justify is a vicious cycle
 description:
   "Dependabot is on fire. The model yells. The meeting says add TLS. Fine. Is
   this stopping an attacker, or feeding a checklist?"
-image: "hero.png"
+image: "hero.jpg"
 ---
 
 I've already written about [compliance
@@ -17,7 +17,7 @@ always paints `X high-severity vulnerabilities`. And a devops engineer, now and
 then, starts arguing that our microservices, inside one locked-down AWS VPC,
 should really talk over TLS.
 
-![a dim bureaucratic engineering review room rendered like a grim technical cathedral. Automated scanner alerts, dependency update cards, CVSS badges, and compliance checklists are stacked like holy relics. In the center is an empty evidence table: no exploit trace, no attacker path, no threat model. A small network diagram of microservices inside a locked-down VPC sits nearby, surrounded by red warning slips and unanswered question marks](hero.png)
+![a dim bureaucratic engineering review room rendered like a grim technical cathedral. Automated scanner alerts, dependency update cards, CVSS badges, and compliance checklists are stacked like holy relics. In the center is an empty evidence table: no exploit trace, no attacker path, no threat model. A small network diagram of microservices inside a locked-down VPC sits nearby, surrounded by red warning slips and unanswered question marks](hero.jpg)
 
 Different mouths, one noise: **add more security, now.** Not one of them showed
 me an attacker. Not one showed me the threat.

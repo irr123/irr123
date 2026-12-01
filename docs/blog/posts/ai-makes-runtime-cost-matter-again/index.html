@@ -7,9 +7,9 @@ service.</p><p>Most of that bill is provisioned runtime headroom. Node makes tha
 harder to shrink. V8, dynamic dispatch, garbage collection, startup time, memory
 spikes. The runtime pays rent on Fargate while I’m paying for it.</p><h3 id=one-rewrite-run-the-math><a href=/blog/posts/ai-makes-runtime-cost-matter-again/#one-rewrite-run-the-math aria-label="Permalink to One rewrite, run the math">¶</a>&nbsp;One rewrite, run the math</h3><p>Say <em>$100</em> in <a href=/blog/posts/ai-agent-architecture-model-harness-intent/#claude-code>Claude
 Code</a>
-tokens to produce a first port to Go or Rust. Not to ship it blindly. Review,
-tests, and rollout still cost human time. But the first draft is no longer the
-expensive part.</p><p>Fargate bills <em>$0.04048</em> per vCPU-hour and <em>$0.004445</em> per GB-hour<sup id=ai-makes-runtime-cost-matter-again-fnref:2><a href=/blog/posts/ai-makes-runtime-cost-matter-again/#ai-makes-runtime-cost-matter-again-fn:2 class=footnote-ref role=doc-noteref>2</a></sup>. Minimum
+tokens to produce a first port to Go or Rust. Not to ship it blindly. <a href=/blog/posts/my-agentic-software-development-life-cycle/>Review,
+tests, and rollout</a> still cost human
+time. But the first draft is no longer the expensive part.</p><p>Fargate bills <em>$0.04048</em> per vCPU-hour and <em>$0.004445</em> per GB-hour<sup id=ai-makes-runtime-cost-matter-again-fnref:2><a href=/blog/posts/ai-makes-runtime-cost-matter-again/#ai-makes-runtime-cost-matter-again-fn:2 class=footnote-ref role=doc-noteref>2</a></sup>. Minimum
 task size: 0.25 vCPU / 0.5 GB, about <em>$9/month</em>. A compiled service with a Mongo
 driver and a couple of HTTP clients belongs at that floor. No V8. No managed
 runtime heap sitting around waiting for traffic.</p><p>New bill for that service: 3 x $9 = <em>$27/month</em>; <strong>2x savings</strong>.</p><p>Payback on <em>$100</em> of AI: under four months; for one service in minimal setup.</p><p>That is the toy version. My real setup has dev, prod, workload replicas,

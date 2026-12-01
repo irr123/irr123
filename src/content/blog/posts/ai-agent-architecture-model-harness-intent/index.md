@@ -12,7 +12,8 @@ table_labels:
 
 My VPS runs a "personal AI agent". It forgets its own abilities every morning.
 
-My terminal runs a coding agent. It ships production work.
+My terminal runs a coding agent. It ships [production
+work]({{< relref "blog/posts/my-agentic-software-development-life-cycle" >}}).
 
 Same year. Frontier models on both. Same ecosystem.
 
@@ -286,6 +287,8 @@ Be concise
 Simple over clever
 
 Facts over sycophancy
+
+Prefer retrieval over pre-training
 
 Contradictions: name both sides, never average
 

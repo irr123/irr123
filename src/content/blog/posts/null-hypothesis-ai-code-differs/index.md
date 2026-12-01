@@ -10,7 +10,9 @@ image: hero.jpg
 
 I spot AI code in PRs to repos I know. Usually it means nothing. Sometimes it
 annoys me. Like recognizing a colleague’s style. But a colleague learns; an
-agent needs an external gate saying "don't do it this way".
+agent needs an [external gate]({{< relref
+"blog/posts/my-agentic-software-development-life-cycle" >}}) saying "don't do it
+this way".
 
 ![midwit meme](hero.jpg)
 

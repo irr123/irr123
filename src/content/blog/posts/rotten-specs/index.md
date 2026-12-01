@@ -106,8 +106,10 @@ while trying to ship a local POC.
 While models earn more intelligence, your codebase is still the source of truth.
 The agent gets a new version every hour. The repo is the one worth investing in.
 
-The software development cycle has been here for decades. LLM marketing tries to
-bury it. Rotten specs are the punishment for blind faith in the Machine God.
+The [software development cycle]({{< relref
+"blog/posts/my-agentic-software-development-life-cycle" >}}) has been here for
+decades. LLM marketing tries to bury it. Rotten specs are the punishment for
+blind faith in the Machine God.
 
 {data-content="footnotes"}
 

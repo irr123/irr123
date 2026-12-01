@@ -31,9 +31,10 @@ spikes. The runtime pays rent on Fargate while I'm paying for it.
 
 Say _$100_ in [Claude
 Code]({{< relref "blog/posts/ai-agent-architecture-model-harness-intent/#claude-code" >}})
-tokens to produce a first port to Go or Rust. Not to ship it blindly. Review,
-tests, and rollout still cost human time. But the first draft is no longer the
-expensive part.
+tokens to produce a first port to Go or Rust. Not to ship it blindly. [Review,
+tests, and rollout]({{< relref
+"blog/posts/my-agentic-software-development-life-cycle" >}}) still cost human
+time. But the first draft is no longer the expensive part.
 
 Fargate bills _$0.04048_ per vCPU-hour and _$0.004445_ per GB-hour[^2]. Minimum
 task size: 0.25 vCPU / 0.5 GB, about _$9/month_. A compiled service with a Mongo
