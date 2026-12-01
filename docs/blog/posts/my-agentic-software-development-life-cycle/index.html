@@ -66,8 +66,8 @@ attention.</p><p>A local dev environment with a minimal set of dependencies is a
 opportunity to give the agent more autonomy by letting it run everything
 required and test the result.</p><p>I prefer that to building a pipeline that deploys the whole service to a test
 environment for an agent to test. Local runs have fewer dependencies and less
-room for environment drift. That pipeline is the least reliable and least
-valuable part of the job.</p><h4 id=rules-are-not-permissions><a href=/blog/posts/my-agentic-software-development-life-cycle/#rules-are-not-permissions aria-label="Permalink to Rules are not permissions">¶</a>&nbsp;Rules are not permissions</h4><p>Never treat <code>AGENTS.md</code> or other instructions as deterministic rules. Context
+room for environment drift. That pipeline is the least valuable option because
+it costs the most and is the least reliable.</p><h4 id=rules-are-not-permissions><a href=/blog/posts/my-agentic-software-development-life-cycle/#rules-are-not-permissions aria-label="Permalink to Rules are not permissions">¶</a>&nbsp;Rules are not permissions</h4><p>Never treat <code>AGENTS.md</code> or other instructions as deterministic rules. Context
 cannot enforce rules on an agent. Use ACLs, sandboxing or virtualization, and
 real permissions for databases and repositories.</p><p>Git hooks aren’t protection. Use a protected branch with a CI gate.</p><h4 id=agentic-e2e-testing><a href=/blog/posts/my-agentic-software-development-life-cycle/#agentic-e2e-testing aria-label="Permalink to Agentic E2E testing">¶</a>&nbsp;Agentic E2E testing</h4><p>I wrote that agentic testing is unreliable but still useful. An agent can run
 E2E scenarios in a browser, collect screenshots and errors, and produce <em>a</em>

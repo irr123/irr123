@@ -173,8 +173,8 @@ required and test the result.
 
 I prefer that to building a pipeline that deploys the whole service to a test
 environment for an agent to test. Local runs have fewer dependencies and less
-room for environment drift. That pipeline is the least reliable and least
-valuable part of the job.
+room for environment drift. That pipeline is the least valuable option because
+it costs the most and is the least reliable.
 
 #### Rules are not permissions
 
