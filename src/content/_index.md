@@ -7,6 +7,8 @@ description:
 excludeFromPostList: true
 ---
 
+<br />
+
 Looking for something specific? [Search]({{< relref "search" >}}) beats
 scrolling, but:
 
