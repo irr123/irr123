@@ -3,4 +3,10 @@ title: "Kolupy ⛏"
 excludeFromPostList: true
 ---
 
-New age coding agent [in progress...](https://github.com/irr123/kolupy)
+Rus: Колупай
+
+Pronunciation: /kəɫʊˈpaj/ (kuh-loo-PAI)
+
+<br/>
+New age coding agent
+<a href="https://github.com/irr123/kolupy" rel="me">in progress...</a>
