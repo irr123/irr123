@@ -1,14 +1,15 @@
 # THE ARCHIVE :: [IVAN BOGOMOLOV]
 
-> Personal notes on architecture, operations, self-hosting, networking, privacy, and AI. I build software and record the failures too.
+> Personal notes on architecture, operations, self-hosting, networking, privacy, and AI.
+> I build software and record the failures too.
 
 Primary signal: a public build log. No marketing layer.
 
-## KEY NODES
+## MAP
 
-- [Homebase](https://bogomolov.work/)
+- [Home](https://bogomolov.work/)
 - [The Archive](https://bogomolov.work/blog/)
-- [About Ivan](https://bogomolov.work/about/)
+- [About and Contact](https://bogomolov.work/about/)
 - [Uses](https://bogomolov.work/uses/)
 - [Search](https://bogomolov.work/search/)
 - [Privacy](https://bogomolov.work/privacy/)
