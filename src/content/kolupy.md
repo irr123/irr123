@@ -8,5 +8,6 @@ Rus: Колупай
 Pronunciation: /kəɫʊˈpaj/ (kuh-loo-PAI)
 
 <br/>
-New age coding agent
+A composable agent. For coding and whatever.
+
 <a href="https://github.com/irr123/kolupy" rel="me">in progress...</a>
